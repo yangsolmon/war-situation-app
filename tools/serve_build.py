@@ -25,7 +25,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 KEYF = ROOT / "tools" / ".datakey"
-PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 8806
+PORT = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 8806
 sys.path.insert(0, str(ROOT / "tools"))
 from extract import data_js  # noqa: E402
 
